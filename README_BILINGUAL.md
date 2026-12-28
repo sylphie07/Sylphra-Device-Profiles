@@ -41,14 +41,22 @@ Garena puede detectar modificaciones o comportamientos sospechosos por otros mec
 
 El desarrollador no puede comprobar los registros internos de Garena ni garantizar que una cuenta esté libre de revisión o blacklist.
 
-### Restaurar la identidad original
-1. Desactiva el módulo de suplantación.
-2. Reinicia el teléfono para que deje de aplicarse el perfil.
-3. Si Free Fire sigue mostrando o usando la detección anterior, consulta las instrucciones de restauración antes de borrar datos.
+### Primer uso del perfil: borrar datos es obligatorio según las pruebas del desarrollador
+Para que Free Fire vuelva a detectar el modelo suplantado y solicite/active la configuración gráfica correspondiente, **el desarrollador ha observado que es necesario borrar los datos del juego antes del primer inicio con el perfil activo**. Esto fuerza una nueva inicialización/detección del dispositivo. Después, al iniciar sesión, el juego puede habilitar la opción gráfica correspondiente al modelo detectado.
 
-Según las pruebas del desarrollador, Free Fire puede conservar información de detección/configuración gráfica asociada a la cuenta o a sus datos después de la primera detección. El comportamiento puede variar.
+Según las pruebas realizadas, una vez que Free Fire registra esa configuración gráfica, esta puede conservarse en la cuenta/servidor y en la configuración del juego aunque más adelante se desactive o desinstale el módulo. En ese estado, el juego puede mantener las opciones FPS desbloqueadas mientras vuelve a reconocer el teléfono original. Este comportamiento se basa en las pruebas del desarrollador y puede cambiar según la versión del juego o sus sistemas de servidor.
 
-**Borrar los datos del juego puede eliminar ajustes locales y requerir volver a iniciar sesión. Asegúrate de que tu cuenta esté vinculada y de conocer tus credenciales antes de hacerlo.** No se recomienda borrar datos como primer paso.
+### Restaurar por completo la configuración gráfica original
+Si quieres dejar de usar el módulo y que Free Fire vuelva a la configuración gráfica asociada a tu dispositivo original:
+
+1. Desactiva o desinstala el módulo desde ReSukisu/KernelSU.
+2. Reinicia el teléfono para que el perfil de suplantación deje de aplicarse.
+3. **Borra los datos de Free Fire** y vuelve a abrir el juego. Esto elimina la configuración/detección local anterior y permite que el juego vuelva a inicializarse con la identidad original.
+4. Inicia sesión de nuevo y descarga otra vez los recursos que el juego solicite.
+
+**Advertencia importante:** borrar los datos cierra la sesión de Free Fire, puede eliminar ajustes locales y hará que tengas que volver a descargar ropa, paquetes y otros recursos. Antes de hacerlo, asegúrate de que tu cuenta esté vinculada al método que utilizas (Facebook, Google, VK, Apple, etc., según corresponda) y de que tienes acceso a esa cuenta y sus credenciales. Si no puedes recuperar el acceso, no borres los datos.
+
+---
 
 ### Responsabilidad
 Este módulo es experimental y se proporciona “tal cual”, sin garantías. El uso es voluntario y bajo responsabilidad de cada usuario. El desarrollador no se hace responsable de baneos, sanciones, restricciones, pérdida de cuentas, pérdida de datos, fallos del dispositivo ni otras consecuencias derivadas del uso o modificación del módulo.
@@ -83,15 +91,20 @@ Garena may detect modifications or suspicious behavior through other mechanisms 
 
 The developer cannot access Garena's internal records or guarantee that an account is free from review or blacklist status.
 
-### Restoring the original identity
-1. Disable the spoofing module.
-2. Reboot so the profile is no longer applied.
-3. If Free Fire still displays or uses the previous detection/configuration, consult the restoration instructions before clearing data.
+### First use of a profile: clearing game data is required according to developer testing
+To make Free Fire detect the spoofed model again and request/enable the corresponding graphics configuration, **the developer has observed that clearing the game's data is necessary before the first launch with the profile active**. This forces a fresh initialization/device detection. After signing in, the game may enable the graphics option associated with the detected model.
 
-According to the developer's tests, Free Fire may retain device-detection or graphics-configuration information associated with the account or game data after the first detection. Behavior may vary.
+In the developer's tests, once Free Fire registers that graphics configuration, it may persist in the account/server and game configuration even after the module is later disabled or uninstalled. In that state, the game may retain the unlocked FPS options while recognizing the original phone again. This behavior is based on developer testing and may vary by game version or server-side systems.
 
-**Clearing game data may remove local settings and require signing in again. Make sure your account is linked and that you know your login credentials before doing so.** Do not clear data as the first troubleshooting step.
+### Fully restoring the original graphics configuration
+If you want to stop using the module and return Free Fire to the graphics configuration associated with your original device:
 
+1. Disable or uninstall the module in ReSukisu/KernelSU.
+2. Reboot so the spoofed profile is no longer applied.
+3. **Clear Free Fire's game data** and launch it again. This removes the previous local configuration/detection and lets the game initialize again with the original device identity.
+4. Sign in again and redownload any resources the game requests.
+
+**Important warning:** clearing data signs you out of Free Fire, may remove local settings, and means you will need to download outfits, packs, and other resources again. Before doing this, make sure your account is linked to the login method you use (Facebook, Google, VK, Apple, etc., as applicable) and that you can access that account and its credentials. Do not clear data if you cannot recover your account.
 ### Disclaimer
 This module is experimental and provided “as is”, without warranties. Use is voluntary and at each user's own risk. The developer is not responsible for bans, sanctions, restrictions, account loss, data loss, device failures, or other consequences resulting from using or modifying the module.
 
