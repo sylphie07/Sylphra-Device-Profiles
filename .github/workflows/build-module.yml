@@ -25,20 +25,23 @@ jobs:
           test -f module/profiles/gt50pro_x6891_EXPERIMENTAL.prop
           grep -q '^id=sylphra_device_profiles$' module/module.prop
           grep -q '^version=1.2$' module/module.prop
+          test -s module/customize.sh
+          head -n 1 module/customize.sh | grep -q '^#!/system/bin/sh$'
 
-      - name: Package module ZIP without leading ./ paths
+      - name: Package module ZIP
         run: |
           mkdir -p dist
           cd module
-          zip -r ../dist/Sylphra-Device-Profiles-v1.2.zip module.prop system.prop customize.sh profile-switch.sh profiles
+          zip -r ../dist/Sylphra-Device-Profiles-v1.2-test.zip module.prop system.prop customize.sh profile-switch.sh profiles
           cd ..
-          unzip -l dist/Sylphra-Device-Profiles-v1.2.zip
-          unzip -Z1 dist/Sylphra-Device-Profiles-v1.2.zip | grep -qx 'module.prop'
-          unzip -Z1 dist/Sylphra-Device-Profiles-v1.2.zip | grep -qx 'system.prop'
+          unzip -l dist/Sylphra-Device-Profiles-v1.2-test.zip
+          unzip -Z1 dist/Sylphra-Device-Profiles-v1.2-test.zip | grep -qx 'module.prop'
+          unzip -Z1 dist/Sylphra-Device-Profiles-v1.2-test.zip | grep -qx 'system.prop'
+          unzip -Z1 dist/Sylphra-Device-Profiles-v1.2-test.zip | grep -qx 'customize.sh'
 
       - name: Upload ZIP artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Sylphra-Device-Profiles-v1.2
-          path: dist/Sylphra-Device-Profiles-v1.2.zip
+          name: Sylphra-Device-Profiles-v1.2-test
+          path: dist/Sylphra-Device-Profiles-v1.2-test.zip
           if-no-files-found: error
