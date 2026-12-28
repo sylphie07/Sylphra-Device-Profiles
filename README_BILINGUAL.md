@@ -1,6 +1,11 @@
 # Sylphra Device Profiles
 ### Experimental Android device-identity profiles for Garena Free Fire / Free Fire MAX
 
+### Root setup / Configuración de root
+**ES:** El módulo fue desarrollado y probado principalmente con root temporal mediante DFroot y ReSukisu, por lo que esta es la configuración recomendada por el creador. No significa que el root temporal tenga más funciones ni que el root permanente no sirva: este último puede funcionar con un gestor compatible, pero no fue la configuración principal de pruebas. **No necesitas rootear permanentemente tu teléfono para usar el módulo.** Si reinicias y tu root temporal se pierde, tendrás que activarlo otra vez cuando necesites administrar el módulo o realizar acciones que requieran root.
+
+**EN:** The module was mainly developed and tested with temporary root through DFroot and ReSukisu, so this is the creator's recommended setup. This does not mean temporary root has more features or permanent root cannot work: permanent root may work with a compatible manager, but it was not the primary test setup. **You do not need to permanently root your phone to use this module.** If a reboot removes temporary root, you must activate it again whenever you need to manage the module or perform actions requiring root.
+
 **Project status:** Experimental · Personal project  
 **Target games:** Garena Free Fire and Free Fire MAX only  
 **Tested device family:** Infinix only  
