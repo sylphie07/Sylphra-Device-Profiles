@@ -1,0 +1,10 @@
+# Sylphra profile: Infinix GT 50 Pro X6891
+# EXPERIMENTAL / NOT DEVICE-TESTED
+# Minimal model identity adaptation based on the target model name.
+# Do not treat this profile as validated or guaranteed.
+ro.product.manufacturer=INFINIX
+ro.product.brand=Infinix
+ro.product.model=Infinix X6891
+ro.product.name=X6891
+ro.product.system.model=Infinix X6891
+ro.product.vendor.model=Infinix X6891
