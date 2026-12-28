@@ -1,0 +1,8 @@
+# Sylphra profile: Infinix GT 30 Pro X6873
+# Developer-tested base profile. Device identity properties only.
+ro.product.manufacturer=INFINIX
+ro.product.brand=Infinix
+ro.product.model=Infinix X6873
+ro.product.name=X6873-OP
+ro.product.system.model=Infinix X6873
+ro.product.vendor.model=Infinix X6873
