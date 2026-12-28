@@ -1,0 +1,42 @@
+name: Build Sylphra Device Profiles ZIP
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'module/**'
+      - '.github/workflows/build-module.yml'
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate module structure
+        run: |
+          test -f module/module.prop
+          test -f module/system.prop
+          test -f module/customize.sh
+          test -f module/profile-switch.sh
+          test -f module/profiles/gt30pro_x6873.prop
+          test -f module/profiles/gt50pro_x6891_EXPERIMENTAL.prop
+          grep -q '^id=sylphra_device_profiles$' module/module.prop
+          grep -q '^version=1.2$' module/module.prop
+
+      - name: Package module ZIP
+        run: |
+          mkdir -p dist
+          cd module
+          zip -r ../dist/Sylphra-Device-Profiles-v1.2.zip .
+          cd ..
+          unzip -l dist/Sylphra-Device-Profiles-v1.2.zip
+
+      - name: Upload ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Sylphra-Device-Profiles-v1.2
+          path: dist/Sylphra-Device-Profiles-v1.2.zip
+          if-no-files-found: error
