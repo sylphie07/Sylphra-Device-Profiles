@@ -3,10 +3,9 @@
 # Run as root. Usage: sh profile-switch.sh gt30 | gt50 | original
 # Then reboot manually. This script does not reboot or touch game files.
 
-SCRIPT_DIR="$(cd "$(dirname "$0")" 2>/dev/null && pwd)"
-MODDIR="$SCRIPT_DIR"
+MODDIR="$(cd "$(dirname "$0")" 2>/dev/null && pwd)"
 SYSTEM_PROP="$MODDIR/system.prop"
-PROFILE_DIR="$MODDIR/../profiles"
+PROFILE_DIR="$MODDIR/profiles"
 
 case "$1" in
   gt30)
@@ -31,6 +30,7 @@ esac
 
 if [ ! -f "$SRC" ]; then
   echo "Profile file not found: $SRC"
+  echo "Ensure the profile files are bundled in the module's profiles/ directory."
   exit 1
 fi
 
