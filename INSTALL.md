@@ -2,11 +2,15 @@
 
 ## Español
 
-### Requisitos
-- Android con un gestor de módulos compatible con el formato del ZIP (por ejemplo, KernelSU/ReSukisu).
-- Root activo para instalar/administrar el módulo.
+### Requisitos y tipo de root
+- Android con un gestor de módulos compatible con el ZIP (por ejemplo, ReSukisu/KernelSU).
+- Root activo para instalar y administrar el módulo.
 - Cuenta de Free Fire vinculada y acceso a su método de inicio de sesión.
 - Solo se ha probado en Infinix. Compatibilidad con otros fabricantes desconocida.
+
+**Root temporal (recomendado):** el módulo fue desarrollado y probado principalmente con root temporal mediante DFroot y ReSukisu. Es la configuración recomendada por el creador, pero no significa que tenga más funciones ni que el root permanente sea incompatible. **No necesitas rootear permanentemente tu teléfono para usar este módulo.** Con root temporal, si reinicias y se pierde el acceso root, tendrás que volver a activar el método de root temporal cuando necesites administrar módulos o ejecutar acciones que lo requieran. El comportamiento del módulo instalado tras reiniciar depende del gestor y de cómo se aplique el módulo.
+
+**Root permanente:** también puede servir con un gestor compatible, pero no ha sido la configuración principal de pruebas del creador; por tanto, no se ofrece garantía adicional de compatibilidad.
 
 ### Instalación y primera detección del perfil
 1. Lee primero el README y el aviso de riesgos.
@@ -26,16 +30,17 @@
 
 Según las pruebas del desarrollador, la configuración gráfica desbloqueada puede permanecer registrada en la cuenta/servidor incluso tras desactivar o desinstalar el módulo; borrar los datos del juego es el procedimiento observado para volver a inicializar la detección y la configuración con el teléfono original. Esto puede variar según versión del juego y sistemas de Garena.
 
-### Root temporal
-Si tu root es temporal y se pierde tras reiniciar, desactivar el módulo y reiniciar permite que el sistema arranque sin el perfil aplicado. Vuelve a activar root solo si necesitas administrar el módulo.
-
 ## English
 
-### Requirements
-- Android with a module manager compatible with the ZIP format (for example, KernelSU/ReSukisu).
-- Active root access to install/manage the module.
+### Requirements and root type
+- Android with a ZIP-compatible module manager (for example, ReSukisu/KernelSU).
+- Active root access to install and manage the module.
 - A Free Fire account linked to a login method you can access.
 - Infinix only has been tested. Compatibility with other manufacturers is unknown.
+
+**Temporary root (recommended):** the module was mainly developed and tested with temporary root through DFroot and ReSukisu. This is the creator's recommended setup, but it does not mean it has more features or that permanent root is incompatible. **You do not need to permanently root your phone to use this module.** With temporary root, if a reboot removes root access, you will need to reactivate your temporary-root method whenever you need to manage modules or perform actions that require root. Whether the installed module remains applied after reboot depends on the manager and its module implementation.
+
+**Permanent root:** it may also work with a compatible manager, but it was not the creator's primary testing setup; therefore, no additional compatibility guarantee is made.
 
 ### Installation and first profile detection
 1. Read the README and risk notice first.
@@ -51,9 +56,6 @@ Si tu root es temporal y se pierde tras reiniciar, desactivar el módulo y reini
 3. **Clear Free Fire's game data** to remove the previous local configuration/detection and let the game initialize with the original identity.
 4. Launch the game, sign in again, and redownload requested resources.
 
-**Warning:** clearing data signs you out, may remove local settings and downloaded outfits/packs, and requires downloading resources again. Before doing so, confirm that your account is linked to the login method you use (Facebook, Google, VK, Apple, or another available method) and that you can access it and its credentials. If you cannot recover your account, do not clear the data.
+**Warning:** clearing data signs you out, may remove local settings and downloaded outfits/packs, and requires downloading resources again. Before doing so, confirm that your account is linked to the login method you use (Facebook, Google, VK, Apple, or another available method) and that you can access it and its credentials. If you cannot recover the account, do not clear the data.
 
 According to developer testing, the unlocked graphics configuration may remain registered to the account/server even after the module is disabled or uninstalled; clearing game data is the observed procedure to reinitialize detection and configuration with the original phone. This may vary by game version and Garena systems.
-
-### Temporary root
-If root is temporary and is lost after reboot, disabling the module and rebooting lets the system start without the spoofed profile. Enable root again only if you need to manage the module.
